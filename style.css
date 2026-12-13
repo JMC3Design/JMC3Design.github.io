@@ -1,8 +1,8 @@
 :root { color-scheme: light dark; --accent: #1f6feb; }
 body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; max-width: 680px; margin: 0 auto; padding: 48px 24px 64px; }
-header { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; }
-header img { width: 72px; height: 72px; }
-h1 { font-size: 34px; margin: 0; }
+header { margin-bottom: 24px; }
+.wordmark { width: 240px; height: auto; display: block; }
+h1 { font-size: 30px; margin: 0 0 16px; }
 h2 { font-size: 20px; margin-top: 32px; }
 a { color: var(--accent); }
 footer { margin-top: 48px; font-size: 14px; opacity: .7; }
